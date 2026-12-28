@@ -1,0 +1,33 @@
+body {
+    max-width: 50rem;
+    margin: 3rem auto;
+    padding: 0 1rem;
+    color: #222;
+    background: #fdfcf8;
+}
+
+h2 {
+    margin-top: 2.5rem;
+    border-bottom: 1px solid #ddd;
+}
+
+dt {
+    margin-top: 0.5rem;
+}
+
+dd {
+    margin: 0;
+}
+
+.entries dt {
+    font-weight: bold;
+}
+
+code {
+    word-break: break-all;
+}
+
+footer {
+    margin-top: 3rem;
+    color: #888;
+}
