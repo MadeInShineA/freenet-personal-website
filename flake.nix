@@ -4,7 +4,7 @@
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs?ref=nixos-unstable";
     flake-utils.url = "github:numtide/flake-utils";
-    freenet.url = "github:freenet/freenet-core/v1.0.0";
+    freenet.url = "github:freenet/freenet-core/v1.0.1";
   };
 
   outputs =
