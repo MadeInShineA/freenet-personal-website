@@ -4,7 +4,7 @@
 <a href="https://www.aihonestybadge.com" target="_blank" rel="noopener"><img src="https://www.aihonestybadge.com/badges/no-ai-small.svg" alt="No AI" height="20"></a>
 [![License: MIT NON-AI](https://img.shields.io/badge/License-MIT_NON--AI-blue.svg)](LICENSE)
 
-This repository contains my personal website, which is hosted on the [Freenet](https://freenet.org/) network and available to people outside the network [here](https://web.freenet.org/v1/contract/web/BQ1iZ75gvQUs69ZASMznK5tPZeG3JCSCrZh1rjX6mu39/).
+This repository contains my personal website, which is hosted on the [Freenet](https://freenet.org/) network. You can visit it [through your own Freenet node](http://127.0.0.1:7509/v1/contract/web/BQ1iZ75gvQUs69ZASMznK5tPZeG3JCSCrZh1rjX6mu39/) or, if you're outside the network, [through the public gateway](https://web.freenet.org/v1/contract/web/BQ1iZ75gvQUs69ZASMznK5tPZeG3JCSCrZh1rjX6mu39/).
 
 ## License
 
